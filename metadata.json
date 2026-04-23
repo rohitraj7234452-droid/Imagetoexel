@@ -1,0 +1,5 @@
+{
+  "name": "Img2Excel AI",
+  "description": "Convert images of tables and documents into Excel spreadsheets with 99% accuracy using Gemini 3.1 Pro.",
+  "requestFramePermissions": []
+}
